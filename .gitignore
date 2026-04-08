@@ -1,0 +1,17 @@
+# Virtual Environment
+venv/
+
+# Python Bytecode
+__pycache__/
+
+# Visual Studio Code settings
+.vscode/
+
+# Video files
+*/videos/
+
+# Model weights
+*.pt
+
+# Project details
+details/
