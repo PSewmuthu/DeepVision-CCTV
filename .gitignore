@@ -7,8 +7,8 @@ __pycache__/
 # Visual Studio Code settings
 .vscode/
 
-# Video files
-*/videos/
+# Data files
+data/
 
 # Model weights
 *.pt

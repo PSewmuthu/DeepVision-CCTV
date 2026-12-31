@@ -1,0 +1,14 @@
+filename,relative_path,readable,width,height,resolution,fps,frame_count,duration_seconds,size_mib,estimated_bitrate_mbps,decoder_backend,scene_category,source,source_reference,permission_status,annotation_status,recording_group,benchmark_role
+football_playing.mp4,videos\football_playing.mp4,True,1280,720,1280x720,25.0,630,25.2,6.849872589111328,2.280194285714286,FFMPEG,indoor_sports,,,unverified,not_provided,,general_detection_candidate
+rouen_video.avi,videos\rouen_video.avi,True,1024,576,1024x576,25.0,630,25.2,11.60693359375,3.863730793650794,FFMPEG,traffic_intersection,,,unverified,not_provided,,pending_review
+video1.mp4,videos\video1.mp4,True,848,478,848x478,25.0,551,22.04,3.399118423461914,1.2937328493647913,FFMPEG,outdoor_fixed_camera,,,unverified,not_provided,,pending_review
+video10.mp4,videos\video10.mp4,True,640,352,640x352,25.0,861,34.44,5.66200065612793,1.3791029036004645,FFMPEG,indoor_fixed_camera,,,unverified,not_provided,,pending_review
+video11.mp4,videos\video11.mp4,True,848,478,848x478,30.0,529,17.633333333333333,3.4290685653686523,1.6312917958412099,FFMPEG,moving_camera,,,unverified,not_provided,,challenge_candidate
+video12.mp4,videos\video12.mp4,True,1080,1080,1080x1080,30.0,1393,46.43333333333333,54.108070373535156,9.775119712849966,FFMPEG,outdoor_pedestrian_vehicle,,,unverified,not_provided,,pending_review
+video14.mp4,videos\video14.mp4,True,1920,1080,1920x1080,15.151515151515152,364,24.023999999999997,6.179015159606934,2.1575647685647685,FFMPEG,outdoor_commercial_area,,,unverified,not_provided,,pending_review
+video17.mp4,videos\video17.mp4,True,144,256,144x256,25.0,1294,51.76,1.2051124572753906,0.19530942812983,FFMPEG,edited_vertical_video,,,unverified,not_provided,,excluded_from_primary_benchmark
+video19.mp4,videos\video19.mp4,True,320,360,320x360,25.0,964,38.56,1.3551416397094727,0.294806846473029,FFMPEG,indoor_retail,,,unverified,not_provided,,pending_review
+video21.mp4,videos\video21.mp4,True,478,850,478x850,30.0,652,21.733333333333334,4.267599105834961,1.6472031901840491,FFMPEG,edited_media,,,unverified,not_provided,,excluded_from_primary_benchmark
+video3.mp4,videos\video3.mp4,True,720,720,720x720,30.0,898,29.933333333333334,1.349379539489746,0.37815420935412025,FFMPEG,edited_cctv_media,,,unverified,not_provided,,excluded_from_primary_benchmark
+video4.mp4,videos\video4.mp4,True,848,482,848x482,24.80134781095071,976,39.3527,7.550156593322754,1.6094271549347312,FFMPEG,building_entrance,,,unverified,not_provided,,pending_review
+video9.mp4,videos\video9.mp4,True,848,478,848x478,29.97002997002997,1289,43.00963333333333,8.371574401855469,1.632793645454623,FFMPEG,edited_cctv_media,,,unverified,not_provided,,excluded_from_primary_benchmark

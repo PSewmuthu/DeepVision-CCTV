@@ -1,0 +1,9 @@
+split,filename,readable,width,height,label_exists,annotation_count,validation_error_count,validation_errors
+train,000000000009.jpg,True,640,480,True,8,0,
+train,000000000025.jpg,True,640,426,True,2,0,
+train,000000000030.jpg,True,640,428,True,2,0,
+train,000000000034.jpg,True,640,425,True,1,0,
+val,000000000036.jpg,True,481,640,True,2,0,
+val,000000000042.jpg,True,640,478,True,1,0,
+val,000000000049.jpg,True,381,500,True,9,0,
+val,000000000061.jpg,True,640,488,True,5,0,
