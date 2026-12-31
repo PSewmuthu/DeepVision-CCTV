@@ -1,0 +1,20 @@
+{
+    "model": "yolo26n",
+    "round": 3,
+    "execution_order": 2,
+    "images": 100,
+    "duration_seconds": 5.354002700012643,
+    "throughput": 18.677614787113175,
+    "mean_latency_ms": 53.48228600283619,
+    "p95_latency_ms": 63.42565504019149,
+    "mean_inference_ms": 47.56332899618428,
+    "cpu_seconds": 21.1875,
+    "cpu_usage_percent": 24.733247706372524,
+    "initial_ram_mib": 473.2734375,
+    "peak_sampled_ram_mib": 473.921875,
+    "torch_threads_before": 4,
+    "torch_threads_after": 4,
+    "AP50_95": 0.46128723458950327,
+    "AP50": 0.6362165925694204,
+    "AP_small": 0.26311537289408465
+}
