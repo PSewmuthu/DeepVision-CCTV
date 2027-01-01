@@ -13,6 +13,9 @@ data/
 # Models
 models/
 
+# Experiment files
+experiments/
+
 # Model weights
 *.pt
 
